@@ -10,7 +10,9 @@ import {
   BookOpen,
   PenTool,
   Repeat,
-  List
+  List,
+  Compass,
+  Landmark
 } from 'lucide-react';
 import Exercises from './Exercises';
 import ActiveWave from './ActiveWave';
@@ -102,7 +104,7 @@ export default function LessonView({
           }`}
         >
           <BookOpen className="w-3.5 h-3.5" />
-          <span>{isReview ? 'Synthèse' : 'Dialogue'}</span>
+          <span>{isReview ? 'Synthèse' : 'Leçon'}</span>
         </button>
         <button
           onClick={() => setSubTab('exercises')}
@@ -141,6 +143,25 @@ export default function LessonView({
 
       {subTab === 'dialogue' && (
         <div className="space-y-4">
+          {/* Encart pédagogique : Objectif & Structure de phrase */}
+          {lesson.guide && (
+            <div className="p-4 rounded-2xl bg-sky-50/80 dark:bg-sky-950/30 border border-sky-200/80 dark:border-sky-900/50 space-y-2.5">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-sky-800 dark:text-sky-300">
+                <Compass className="w-4 h-4" />
+                Ce qu’on apprend & Structure
+              </div>
+              <p className="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">
+                {lesson.guide.goal}
+              </p>
+              <div className="px-3 py-2 rounded-xl bg-white/90 dark:bg-slate-900/80 border border-sky-200/60 dark:border-sky-800/60 font-mono text-xs font-semibold text-sky-900 dark:text-sky-200">
+                {lesson.guide.formula}
+              </div>
+              <p className="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+                {lesson.guide.breakdown}
+              </p>
+            </div>
+          )}
+
           {isReview ? (
             <div className="space-y-4">
               {lesson.sections.map((sec, i) => (
@@ -288,6 +309,19 @@ export default function LessonView({
                 ))}
               </div>
             </>
+          )}
+
+          {/* Bulle historico-culturelle */}
+          {lesson.culture && (
+            <div className="p-4 rounded-2xl bg-indigo-50/75 dark:bg-indigo-950/30 border border-indigo-200/80 dark:border-indigo-900/50 space-y-1.5">
+              <div className="flex items-center gap-1.5 text-xs font-bold text-indigo-800 dark:text-indigo-300">
+                <Landmark className="w-4 h-4" />
+                <span>Repère Culture & Histoire • {lesson.culture.title}</span>
+              </div>
+              <p className="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">
+                {lesson.culture.text}
+              </p>
+            </div>
           )}
 
           <button

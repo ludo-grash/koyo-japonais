@@ -4,6 +4,15 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Premières rencontres',
     subtitle: 'Salutations et politesse de base',
+    guide: {
+      goal: 'Saluer, demander comment ça va et remercier sans utiliser de pronoms personnels (« je », « vous »).',
+      formula: '[Nom / Adjectif] + desu (+ ka ?)',
+      breakdown: 'En japonais, « desu » (être) se place toujours à la fin. Ajouter « ka » transforme l’affirmation en question.'
+    },
+    culture: {
+      title: 'L’art de l’ejigi (salutation inclinée)',
+      text: 'Au Japon, on ne se serre pas la main : on incline le buste (15° entre collègues, 30° pour un client). Plus l’inclinaison est profonde, plus le respect est grand.'
+    },
     lines: [
       {
         jp: 'こんにちは。お元気ですか。',
@@ -61,6 +70,15 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Au café',
     subtitle: 'Commander poliment avec « o kudasai »',
+    guide: {
+      goal: 'Commander des articles et exprimer une impression spontanée.',
+      formula: '[Nom 1] to [Nom 2] + o + kudasai',
+      breakdown: 'Le verbe « kudasai » (donnez-moi) vient tout à la fin. La particule « o » (を) s’accroche juste après l’objet commandé.'
+    },
+    culture: {
+      title: 'La culture du thé matcha et des kissaten',
+      text: 'Introduit de Chine au XIIe siècle par les moines zen, le matcha est le cœur de la cérémonie du thé (sadō). Les cafés japonais (kissaten) perpétuent ce soin extrême du service.'
+    },
     lines: [
       {
         jp: 'いらっしゃいませ。ご注文は？',
@@ -118,6 +136,11 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Se présenter',
     subtitle: 'La particule de thème « wa »',
+    guide: {
+      goal: 'Donner son nom, sa nationalité et sa profession.',
+      formula: '[Thème] + wa + [Information] + desu',
+      breakdown: 'La particule « wa » (écrite は) agit comme un projecteur : « Quant à [Thème], voici l’info ».'
+    },
     lines: [
       {
         jp: 'はじめまして。私はリュックです。',
@@ -180,6 +203,15 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Demander son chemin',
     subtitle: 'Où se trouve la gare ? (« doko »)',
+    guide: {
+      goal: 'Localiser un lieu et donner des indications simples.',
+      formula: '[Lieu] + wa + doko desu ka / [Verbe -te] + kudasai',
+      breakdown: 'En japonais, l’ordre de précision va toujours du plus général au plus précis : « Supérette DE coin » (konbini no kado).'
+    },
+    culture: {
+      title: 'Les konbini, piliers des quartiers japonais',
+      text: 'Ouverts 24h/24 (7-Eleven, Lawson, FamilyMart), les konbini servent à la fois de supérette, guichet bancaire, billetterie et point de repère géographique.'
+    },
     lines: [
       {
         jp: 'すみません、駅はどこですか。',
@@ -234,6 +266,11 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Acheter un billet',
     subtitle: 'Chiffres et compteurs (« ikura », « mai »)',
+    guide: {
+      goal: 'Acheter un nombre précis d’objets et comprendre les prix en yens.',
+      formula: '[Objet] + o + [Chiffre + Compteur] + kudasai',
+      breakdown: 'On ne dit jamais « deux billets » directement : on place le compteur (-mai pour les choses plates) après la particule « o ».'
+    },
     lines: [
       {
         jp: '東京まで切符を二枚ください。',
@@ -283,6 +320,15 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Dans une boutique',
     subtitle: 'Démonstratifs « kore, sore, are »',
+    guide: {
+      goal: 'Désigner un objet selon sa distance et demander son prix.',
+      formula: '[Kore / Sore / Are] + wa + [Prix / Adjectif] + desu',
+      breakdown: 'Trois niveaux de distance : « kore » (dans ma main), « sore » (près de toi), « are » (loin de nous deux).'
+    },
+    culture: {
+      title: 'Le yen (円) et l’absence de pourboire',
+      text: 'Créé en 1871 lors de l’ère Meiji (son kanji 円 signifie « rond »), le yen n’a pas de centimes courants. Au Japon, le service est toujours inclus : laisser un pourboire est mal vu.'
+    },
     lines: [
       {
         jp: 'すみません、これはいくらですか。',
@@ -337,6 +383,11 @@ export const LESSONS = [
     type: 'review',
     title: 'Révision & Synthèse 1',
     subtitle: 'Particules essentielles et démonstratifs ko-so-a-do',
+    guide: {
+      goal: 'Consolider l’architecture de base de la phrase japonaise avant de lancer la 2ème Vague à la Leçon 8.',
+      formula: '[Thème] wa + [Complément] o/no/to + [Verbe / Adjectif + desu]',
+      breakdown: 'Toutes les particules sont des postpositions : elles se collent à la fin du mot qu’elles éclairent.'
+    },
     sections: [
       {
         heading: '1. Les particules de base (wa, ka, o, no, to)',
@@ -378,6 +429,11 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'L’heure et le quotidien',
     subtitle: 'Dire l’heure et utiliser les verbes en « -masu »',
+    guide: {
+      goal: 'Indiquer l’heure et situer une action quotidienne dans le temps.',
+      formula: '[Heure] + ni + [Objet] + o + [Verbe -masu]',
+      breakdown: 'La particule « ni » fixe le repère temporel précis (« à 7h »), tandis que le verbe en « -masu » clôt la phrase.'
+    },
     lines: [
       {
         jp: 'すみません、今何時ですか。',
@@ -432,6 +488,15 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'À l’izakaya',
     subtitle: 'Exprimer ses envies (« -tai desu ») et choisir',
+    guide: {
+      goal: 'Dire ce qu’on a envie de manger/faire et arrêter son choix.',
+      formula: '[Chose désirée] + ga + [Radical verbe]-tai desu',
+      breakdown: 'Remplacez « -masu » par « -tai desu » (tabemasu → tabetai desu = vouloir manger). Pour choisir : « [Option] ni shimasu ».'
+    },
+    culture: {
+      title: 'L’izakaya et le rituel du Kanpai',
+      text: 'L’izakaya est le bistrot convivial japonais où l’on partage de petits plats (yakitori, edamame). On attend toujours que tout le monde soit servi avant de lever son verre en disant « Kanpai ! ».'
+    },
     lines: [
       {
         jp: '何を食べたいですか。',
@@ -486,6 +551,11 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'La météo et le week-end',
     subtitle: 'Le passé des adjectifs et des noms',
+    guide: {
+      goal: 'Raconter comment était le temps ou un voyage au passé.',
+      formula: 'Nom/Adj-na + deshita  |  Adj-i (-i → -katta) + desu',
+      breakdown: 'Deux familles d’adjectifs : les adjectifs en -i changent leur terminaison au passé (tanoshii → tanoshikatta desu), tandis que les noms et adjectifs en -na utilisent « deshita ».'
+    },
     lines: [
       {
         jp: '昨日はいい天気でしたね。',
@@ -543,6 +613,15 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Dans le Shinkansen',
     subtitle: 'Moyens de transport (« de ») et durée (« kara... made »)',
+    guide: {
+      goal: 'Indiquer un moyen de transport, un trajet et sa durée.',
+      formula: '[Départ] kara [Arrivée] made + [Moyen] de + ikimasu',
+      breakdown: '« Kara » (depuis) et « made » (jusqu’à) encadrent l’itinéraire ; « de » marque l’outil ou le transport utilisé.'
+    },
+    culture: {
+      title: 'Le Shinkansen, pionnier de la grande vitesse (1964)',
+      text: 'Inauguré pour les Jeux olympiques de Tokyo de 1964 entre Tokyo et Osaka, le Shinkansen est célèbre pour sa ponctualité à la seconde près et son confort silencieux.'
+    },
     lines: [
       {
         jp: 'どうやって大阪まで行きますか。',
@@ -600,6 +679,15 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Proposer une sortie',
     subtitle: 'Inviter poliment (« -masen ka ») et proposer (« -mashō »)',
+    guide: {
+      goal: 'Lancer une invitation sans mettre l’autre dans l’embarras et fixer un rendez-vous.',
+      formula: '[Action] + masen ka ?  →  [Action] + mashō !',
+      breakdown: 'Utiliser la question négative (« ne feriez-vous pas... ? ») laisse poliment la porte ouverte à un refus. « -mashō » scelle l’accord (« faisons-le ! »).'
+    },
+    culture: {
+      title: 'Hachikō, symbole de fidélité à Shibuya',
+      text: 'Dans les années 1920, le chien akita Hachikō attendait chaque soir son maître à la gare de Shibuya, continuant pendant 9 ans après le décès de celui-ci. Sa statue est aujourd’hui le point de rendez-vous le plus célèbre de Tokyo.'
+    },
     lines: [
       {
         jp: '土曜日、一緒に映画を見ませんか。',
@@ -654,6 +742,11 @@ export const LESSONS = [
     type: 'dialogue',
     title: 'Goûts et passions',
     subtitle: 'Exprimer ce qu’on aime (« ga suki desu »)',
+    guide: {
+      goal: 'Parler de ses préférences et de ses points forts avec nuance.',
+      formula: '[Passion / Talent] + ga + [suki / tokui / jōzu] + desu',
+      breakdown: 'En japonais, « aimer » (suki) et « être doué » (jōzu) sont des adjectifs : ce que vous aimez est grammaticalement le sujet marqué par « ga ».'
+    },
     lines: [
       {
         jp: 'どんな音楽が好きですか。',
@@ -708,6 +801,11 @@ export const LESSONS = [
     type: 'review',
     title: 'Révision & Synthèse 2',
     subtitle: 'Verbes en -masu, passé des adjectifs et nuances',
+    guide: {
+      goal: 'Maîtriser les conjugaisons polies de base et distinguer les particules de lieu « ni » et « de ».',
+      formula: '[Temps] ni + [Lieu d’action] de + [Objet] o + [Radical verbe + terminaison]',
+      breakdown: 'Un seul radical verbal (ex. iki-) suffit pour former le présent, le passé, la négation, l’envie et l’invitation.'
+    },
     sections: [
       {
         heading: '1. Les formes verbales polies (-masu)',

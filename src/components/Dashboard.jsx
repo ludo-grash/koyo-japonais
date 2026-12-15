@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BookOpen, Sparkles, CheckCircle2, Flame, Grid, Layers } from 'lucide-react';
+import { BookOpen, Sparkles, CheckCircle2, Flame, Grid, Layers, Landmark } from 'lucide-react';
 import KanaChart from './KanaChart';
 
 export default function Dashboard({
@@ -99,7 +99,7 @@ export default function Dashboard({
                   Leçon {passiveLesson.id} : {passiveLesson.title}
                 </div>
                 <div className="text-xs text-stone-600 dark:text-stone-400 mt-1">
-                  Écoute, compréhension & exercices
+                  Structure, dialogue & exercices
                 </div>
               </button>
 
@@ -123,7 +123,7 @@ export default function Dashboard({
                 <div className="p-4 rounded-2xl bg-stone-100/70 dark:bg-slate-800/50 border border-stone-200/60 dark:border-slate-800 flex flex-col justify-center">
                   <div className="text-xs font-bold text-stone-500 mb-1">2ème Vague • Active</div>
                   <p className="text-xs text-stone-500 dark:text-stone-400">
-                    Se débloque automatiquement à partir de la <strong>Leçon 8</strong> (reprise active de la Leçon 1).
+                    Se débloque à la <strong>Leçon 8</strong> (reprise active de la Leçon 1).
                   </p>
                 </div>
               )}
@@ -162,11 +162,19 @@ export default function Dashboard({
                       {lesson.id}
                     </span>
                     <div className="min-w-0">
-                      <div className="flex items-center gap-2">
+                      <div className="flex items-center gap-1.5">
                         <span className="font-bold text-sm truncate">{lesson.title}</span>
                         {isReview && (
                           <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-200/80 text-amber-900 dark:bg-amber-900/60 dark:text-amber-200 shrink-0">
                             Révision
+                          </span>
+                        )}
+                        {lesson.culture && (
+                          <span
+                            title="Contient une bulle culture"
+                            className="text-indigo-500 dark:text-indigo-400 shrink-0"
+                          >
+                            <Landmark className="w-3.5 h-3.5" />
                           </span>
                         )}
                       </div>
