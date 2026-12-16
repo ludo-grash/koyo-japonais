@@ -36,7 +36,7 @@ export default function KanaChart({ speak }) {
           k.char ? (
             <button
               key={idx}
-              onClick={() => speak(k.char, 0.9)}
+              onClick={() => speak(k.char, 0.9, 'A')}
               className="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-stone-200 dark:border-slate-800 hover:border-red-400 flex flex-col items-center justify-center transition"
             >
               <span className="text-xl font-bold">{k.char}</span>

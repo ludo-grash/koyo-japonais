@@ -13,6 +13,7 @@ export default function ActiveWave({ lesson, speak, isActiveDone, onCompleteActi
   if (items.length === 0) return null;
 
   const current = items[index];
+  const currentSpeaker = current.speaker || (index % 2 === 0 ? 'A' : 'B');
   const isLast = index === items.length - 1;
 
   const handleNext = () => {
@@ -40,7 +41,7 @@ export default function ActiveWave({ lesson, speak, isActiveDone, onCompleteActi
         <button
           onClick={() => {
             setRevealed(true);
-            speak(current.jp, 0.95);
+            speak(current.jp, 0.95, currentSpeaker);
           }}
           className="w-full py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm flex items-center justify-center gap-2 transition"
         >
@@ -58,7 +59,7 @@ export default function ActiveWave({ lesson, speak, isActiveDone, onCompleteActi
               </p>
             </div>
             <button
-              onClick={() => speak(current.jp, 0.95)}
+              onClick={() => speak(current.jp, 0.95, currentSpeaker)}
               className="p-2.5 rounded-full bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300 shrink-0"
             >
               <Volume2 className="w-4 h-4" />

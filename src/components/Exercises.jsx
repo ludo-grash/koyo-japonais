@@ -22,7 +22,7 @@ export default function Exercises({ exercises, speak }) {
             <div className="flex items-center justify-between gap-2">
               <p className="font-bold text-base">{item.jp}</p>
               <button
-                onClick={() => speak(item.jp, 0.95)}
+                onClick={() => speak(item.jp, 0.95, idx % 2 === 0 ? 'A' : 'B')}
                 className="p-2 rounded-full bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300"
               >
                 <Volume2 className="w-4 h-4" />
@@ -88,7 +88,7 @@ export default function Exercises({ exercises, speak }) {
                     Réponse : {item.answer} ({item.hint})
                   </span>
                   <button
-                    onClick={() => speak(item.answer, 0.95)}
+                    onClick={() => speak(item.answer, 0.95, 'A')}
                     className="text-red-600 font-semibold underline"
                   >
                     Écouter

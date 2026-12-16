@@ -22,8 +22,10 @@ export default function LessonView({
   lesson,
   initialTab = 'dialogue',
   speak,
+  speakDialogue,
   stop,
   speaking,
+  activeLineIdx,
   isPassiveDone,
   isActiveDone,
   onBack,
@@ -45,8 +47,7 @@ export default function LessonView({
 
   const playAll = () => {
     if (!lesson.lines) return;
-    const fullText = lesson.lines.map((l) => l.jp).join('。 ');
-    speak(fullText, rate);
+    speakDialogue(lesson.lines, rate);
   };
 
   return (
@@ -195,7 +196,7 @@ export default function LessonView({
                           </div>
                         </div>
                         <button
-                          onClick={() => speak(ex.jp, rate)}
+                          onClick={() => speak(ex.jp, rate, 'A')}
                           className="p-2 rounded-full bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300 shrink-0"
                         >
                           <Volume2 className="w-4 h-4" />
@@ -242,77 +243,98 @@ export default function LessonView({
               </div>
 
               <div className="space-y-3">
-                {lesson.lines.map((line, idx) => (
-                  <div
-                    key={idx}
-                    className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-stone-200/90 dark:border-slate-800 space-y-2"
-                  >
-                    <div className="flex items-start justify-between gap-3">
-                      <div className="space-y-1">
-                        <div className="flex items-center gap-2">
-                          <span className="text-[11px] font-bold text-stone-400">
-                            {idx + 1}.
-                          </span>
-                          <p className="text-lg font-bold leading-snug">{line.jp}</p>
+                {lesson.lines.map((line, idx) => {
+                  const speaker = line.speaker || (idx % 2 === 0 ? 'A' : 'B');
+                  const isB = speaker === 'B';
+                  const isPlayingThis = activeLineIdx === idx;
+
+                  return (
+                    <div
+                      key={idx}
+                      className={`p-4 rounded-2xl border transition space-y-2 ${
+                        isPlayingThis
+                          ? 'bg-red-50/70 dark:bg-red-950/30 border-red-400 dark:border-red-700 shadow-xs'
+                          : 'bg-white dark:bg-slate-900 border-stone-200/90 dark:border-slate-800'
+                      }`}
+                    >
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="space-y-1">
+                          <div className="flex items-center gap-2">
+                            <span
+                              title={isB ? 'Voix B (grave)' : 'Voix A (claire)'}
+                              className={`inline-flex items-center justify-center w-5 h-5 rounded-full text-[10px] font-bold shrink-0 ${
+                                isB
+                                  ? 'bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'
+                                  : 'bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-300'
+                              }`}
+                            >
+                              {speaker}
+                            </span>
+                            <p className="text-lg font-bold leading-snug">{line.jp}</p>
+                          </div>
+                          {showKana && line.kana !== line.jp && (
+                            <p className="text-xs text-stone-500 dark:text-stone-400 pl-7">
+                              {line.kana}
+                            </p>
+                          )}
+                          {showRomaji && (
+                            <p className="text-xs font-medium text-red-600 dark:text-red-400 pl-7">
+                              {line.romaji}
+                            </p>
+                          )}
                         </div>
-                        {showKana && line.kana !== line.jp && (
-                          <p className="text-xs text-stone-500 dark:text-stone-400 pl-5">
-                            {line.kana}
-                          </p>
-                        )}
-                        {showRomaji && (
-                          <p className="text-xs font-medium text-red-600 dark:text-red-400 pl-5">
-                            {line.romaji}
-                          </p>
-                        )}
-                      </div>
 
-                      <div className="flex items-center gap-1.5 shrink-0">
-                        {line.notes && line.notes.length > 0 && (
+                        <div className="flex items-center gap-1.5 shrink-0">
+                          {line.notes && line.notes.length > 0 && (
+                            <button
+                              onClick={() => toggleNote(idx)}
+                              className={`p-2 rounded-full transition ${
+                                openNotes[idx]
+                                  ? 'bg-amber-500 text-white'
+                                  : 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                              }`}
+                              title="Notes grammaticales"
+                            >
+                              <Info className="w-4 h-4" />
+                            </button>
+                          )}
                           <button
-                            onClick={() => toggleNote(idx)}
+                            onClick={() => speak(line.jp, rate, speaker)}
                             className={`p-2 rounded-full transition ${
-                              openNotes[idx]
-                                ? 'bg-amber-500 text-white'
-                                : 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                              isB
+                                ? 'bg-sky-100 text-sky-700 hover:bg-sky-200 dark:bg-sky-950 dark:text-sky-300'
+                                : 'bg-rose-100 text-rose-700 hover:bg-rose-200 dark:bg-rose-950 dark:text-rose-300'
                             }`}
-                            title="Notes grammaticales"
+                            title={`Écouter la réplique (Voix ${speaker})`}
                           >
-                            <Info className="w-4 h-4" />
+                            <Volume2 className="w-4 h-4" />
                           </button>
-                        )}
-                        <button
-                          onClick={() => speak(line.jp, rate)}
-                          className="p-2 rounded-full bg-red-100 text-red-700 hover:bg-red-200 dark:bg-red-950 dark:text-red-300 transition"
-                          title="Écouter la phrase"
-                        >
-                          <Volume2 className="w-4 h-4" />
-                        </button>
+                        </div>
                       </div>
-                    </div>
 
-                    <div className="pt-2 border-t border-stone-100 dark:border-slate-800 pl-5 space-y-0.5">
-                      <p className="text-sm font-medium text-stone-800 dark:text-stone-200">
-                        {line.fr}
-                      </p>
-                      {showLiteral && line.literal && (
-                        <p className="text-xs italic text-stone-500 dark:text-stone-400">
-                          Litt. : {line.literal}
+                      <div className="pt-2 border-t border-stone-100 dark:border-slate-800 pl-7 space-y-0.5">
+                        <p className="text-sm font-medium text-stone-800 dark:text-stone-200">
+                          {line.fr}
                         </p>
+                        {showLiteral && line.literal && (
+                          <p className="text-xs italic text-stone-500 dark:text-stone-400">
+                            Litt. : {line.literal}
+                          </p>
+                        )}
+                      </div>
+
+                      {openNotes[idx] && line.notes && (
+                        <div className="mt-2 ml-7 p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/50 space-y-1">
+                          {line.notes.map((n, nIdx) => (
+                            <p key={nIdx} className="text-xs text-amber-950 dark:text-amber-200">
+                              • {n}
+                            </p>
+                          ))}
+                        </div>
                       )}
                     </div>
-
-                    {openNotes[idx] && line.notes && (
-                      <div className="mt-2 ml-5 p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/50 space-y-1">
-                        {line.notes.map((n, nIdx) => (
-                          <p key={nIdx} className="text-xs text-amber-950 dark:text-amber-200">
-                            • {n}
-                          </p>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </>
           )}
@@ -374,7 +396,7 @@ export default function LessonView({
                 <div className="text-sm text-stone-700 dark:text-stone-300 mt-0.5">{item.fr}</div>
               </div>
               <button
-                onClick={() => speak(item.jp, 0.95)}
+                onClick={() => speak(item.jp, 0.95, 'A')}
                 className="p-2.5 rounded-full bg-stone-100 dark:bg-slate-800 text-stone-700 dark:text-stone-300 hover:text-red-600"
               >
                 <Volume2 className="w-4 h-4" />

@@ -9,7 +9,7 @@ export default function App() {
   const [selected, setSelected] = useState(null);
   const { progress, currentPassiveId, currentActiveId, markPassiveDone, markActiveDone } =
     useProgress();
-  const { speak, stop, speaking } = useSpeech();
+  const { speak, speakDialogue, stop, speaking, activeLineIdx } = useSpeech();
 
   const activeLesson = selected ? LESSONS.find((l) => l.id === selected.id) : null;
 
@@ -30,8 +30,10 @@ export default function App() {
             lesson={activeLesson}
             initialTab={selected.tab}
             speak={speak}
+            speakDialogue={speakDialogue}
             stop={stop}
             speaking={speaking}
+            activeLineIdx={activeLineIdx}
             isPassiveDone={progress.completedPassive.includes(activeLesson.id)}
             isActiveDone={progress.completedActive.includes(activeLesson.id)}
             onBack={() => {

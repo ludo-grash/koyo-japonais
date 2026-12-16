@@ -15,6 +15,7 @@ export const LESSONS = [
     },
     lines: [
       {
+        speaker: 'A',
         jp: 'こんにちは。お元気ですか。',
         kana: 'こんにちは。おげんきですか。',
         romaji: 'Konnichiwa. O-genki desu ka.',
@@ -23,6 +24,7 @@ export const LESSONS = [
         notes: ['« Ka » en fin de phrase remplace le point d’interrogation.']
       },
       {
+        speaker: 'B',
         jp: 'はい、おかげさまで元気です。そちらは？',
         kana: 'はい、おかげさまでげんきです。そちらは？',
         romaji: 'Hai, okagesama de genki desu. Sochira wa?',
@@ -31,6 +33,7 @@ export const LESSONS = [
         notes: ['Renvoyer la question avec « sochira wa ? » (et de votre côté ?) rend l’échange plus naturel.']
       },
       {
+        speaker: 'A',
         jp: '私も元気です。ありがとうございます。',
         kana: 'わたしもげんきです。ありがとうございます。',
         romaji: 'Watashi mo genki desu. Arigatō gozaimasu.',
@@ -39,6 +42,7 @@ export const LESSONS = [
         notes: ['« Watashi mo » signifie « moi aussi » — on retrouve la même structure qu’avec « genki desu ».']
       },
       {
+        speaker: 'B',
         jp: 'すみません、そろそろ行きます。また明日。',
         kana: 'すみません、そろそろいきます。またあした。',
         romaji: 'Sumimasen, sorosoro ikimasu. Mata ashita.',
@@ -47,6 +51,7 @@ export const LESSONS = [
         notes: ['« Mata » (encore / de nouveau) s’associe à un repère de temps : « mata ashita » (à demain).']
       },
       {
+        speaker: 'A',
         jp: 'はい、また明日。さようなら。',
         kana: 'はい、またあした。さようなら。',
         romaji: 'Hai, mata ashita. Sayōnara.',
@@ -79,7 +84,8 @@ export const LESSONS = [
     guide: {
       goal: 'Commander et réagir à ce qu’on goûte, en gardant « desu » et « ne » de la Leçon 1.',
       formula: '[Nom 1] to [Nom 2] + o + kudasai',
-      breakdown: '« To » relie deux noms (« et ») ; « o » marque l’objet avant « kudasai » (donnez-moi).'
+      breakdown: '« To » relie deux noms (« et ») ; « o » marque l’objet avant « kudasai » (donnez-moi).',
+      recap: 'Reprise Leçon 1 : o-genki desu ka, hai ... desu, arigatō gozaimasu'
     },
     culture: {
       title: 'La culture du thé matcha et des kissaten',
@@ -87,6 +93,7 @@ export const LESSONS = [
     },
     lines: [
       {
+        speaker: 'A',
         jp: 'いらっしゃいませ。お元気ですか。ご注文は？',
         kana: 'いらっしゃいませ。おげんきですか。ごちゅうもんは？',
         romaji: 'Irasshaimase. O-genki desu ka. Go-chūmon wa?',
@@ -95,6 +102,7 @@ export const LESSONS = [
         notes: ['Reprise directe de « o-genki desu ka » dans un accueil de café.']
       },
       {
+        speaker: 'B',
         jp: 'はい、元気です。コーヒーと抹茶をください。',
         kana: 'はい、げんきです。コーヒーとまっちゃをください。',
         romaji: 'Hai, genki desu. Kōhī to matcha o kudasai.',
@@ -103,6 +111,7 @@ export const LESSONS = [
         notes: ['« To » = et ; « o » (écrit を) marque ce qu’on demande avec « kudasai ».']
       },
       {
+        speaker: 'A',
         jp: 'かしこまりました。少々お待ちください。',
         kana: 'かしこまりました。しょうしょうおまちください。',
         romaji: 'Kashikomarimashita. Shōshō o-machi kudasai.',
@@ -111,6 +120,7 @@ export const LESSONS = [
         notes: []
       },
       {
+        speaker: 'A',
         jp: 'お待たせしました。こちら、コーヒーと抹茶です。',
         kana: 'おまたせしました。こちら、コーヒーとまっちゃです。',
         romaji: 'O-matase shimashita. Kochira, kōhī to matcha desu.',
@@ -119,6 +129,7 @@ export const LESSONS = [
         notes: ['« Kochira » indique poliment ce qu’on tend ou présente (« voici »).']
       },
       {
+        speaker: 'B',
         jp: 'ありがとうございます。わあ、美味しいですね！',
         kana: 'ありがとうございます。わあ、おいしいですね！',
         romaji: 'Arigatō gozaimasu. Wā, oishii desu ne!',
@@ -151,10 +162,12 @@ export const LESSONS = [
     guide: {
       goal: 'Présenter son identité, son pays et son métier en réutilisant « desu », « ka » et « mo ».',
       formula: '[Thème] + wa + [Information] + desu',
-      breakdown: '« Wa » (écrit は) pose le thème (« quant à moi... »). On retrouve « mo » (aussi) et « arigatō gozaimasu » des leçons 1 et 2.'
+      breakdown: '« Wa » (écrit は) pose le thème (« quant à moi... »). On retrouve « mo » (aussi) et « kochira » des leçons 1 et 2.',
+      recap: 'Reprises Leçons 1-2 : sumimasen, mo (aussi), kochira'
     },
     lines: [
       {
+        speaker: 'B',
         jp: 'すみません、はじめまして。私はリュックです。',
         kana: 'すみません、はじめまして。わたしはリュックです。',
         romaji: 'Sumimasen, hajimemashite. Watashi wa Ryukku desu.',
@@ -163,6 +176,7 @@ export const LESSONS = [
         notes: ['« Wa » (écrit は) annonce le thème : « quant à moi, c’est Luc ».']
       },
       {
+        speaker: 'A',
         jp: 'はじめまして。私は由美です。よろしくお願いします。',
         kana: 'はじめまして。わたしはゆみです。よろしくおねがいします。',
         romaji: 'Hajimemashite. Watashi wa Yumi desu. Yoroshiku onegaishimasu.',
@@ -171,34 +185,37 @@ export const LESSONS = [
         notes: ['« Yoroshiku onegaishimasu » accompagne les présentations pour marquer la bonne entente.']
       },
       {
-        jp: 'こちらこそ。リュックさんはカナダ人ですか。',
-        kana: 'こちらこそ。リュックさんはカナダじんですか。',
-        romaji: 'Kochira koso. Ryukku-san wa Kanada-jin desu ka.',
-        literal: 'De-mon-côté précisément. Luc-M. [thème] Canadien est [?] ?',
-        fr: 'C’est moi qui suis ravi. Luc, êtes-vous Canadien ?',
-        notes: ['« -san » s’ajoute au nom de l’autre, jamais au sien ; « -jin » forme la nationalité.']
+        speaker: 'B',
+        jp: 'こちらこそ。由美さんは学生ですか。',
+        kana: 'こちらこそ。ゆみさんはがくせいですか。',
+        romaji: 'Kochira koso. Yumi-san wa gakusei desu ka.',
+        literal: 'De-mon-côté précisément. Yumi-Mme [thème] étudiante est [?] ?',
+        fr: 'C’est moi qui suis ravi. Yumi, êtes-vous étudiante ?',
+        notes: ['« -san » s’ajoute au nom de l’autre, jamais au sien.']
       },
       {
-        jp: 'はい、カナダ人です。由美さんもカナダ人ですか。',
-        kana: 'はい、カナダじんです。ゆみさんもカナダじんですか。',
-        romaji: 'Hai, Kanada-jin desu. Yumi-san mo Kanada-jin desu ka.',
-        literal: 'Oui, Canadien est. Yumi-Mme aussi Canadienne est [?] ?',
-        fr: 'Oui, je suis Canadien. Et vous aussi, Yumi, vous êtes Canadienne ?',
-        notes: ['« Yumi-san mo » (« Yumi aussi ») réemploie « mo » vu en Leçon 1.']
+        speaker: 'A',
+        jp: 'いいえ、私はエンジニアです。リュックさんもエンジニアですか。',
+        kana: 'いいえ、わたしはエンジニアです。リュックさんもエンジニアですか。',
+        romaji: 'Iie, watashi wa enjinia desu. Ryukku-san mo enjinia desu ka.',
+        literal: 'Non, moi [thème] ingénieure est. Luc-M. aussi ingénieur est [?] ?',
+        fr: 'Non, je suis ingénieure. Et vous aussi, Luc, vous êtes ingénieur ?',
+        notes: ['« Ryukku-san mo » (« Luc aussi ») réemploie « mo » vu en Leçon 1.']
       },
       {
-        jp: 'いいえ、私は日本人です。エンジニアです。',
-        kana: 'いいえ、わたしはにほんじんです。エンジニアです。',
-        romaji: 'Iie, watashi wa Nihon-jin desu. Enjinia desu.',
-        literal: 'Non, moi [thème] Japonais est. Ingénieur est.',
-        fr: 'Non, je suis Japonaise. Je suis ingénieure.',
-        notes: ['Nihon = Japon, Nihon-jin = Japonais(e).']
+        speaker: 'B',
+        jp: 'いいえ、私は学生です。カナダ人です。',
+        kana: 'いいえ、わたしはがくせいです。カナダじんです。',
+        romaji: 'Iie, watashi wa gakusei desu. Kanada-jin desu.',
+        literal: 'Non, moi [thème] étudiant est. Canadien est.',
+        fr: 'Non, je suis étudiant. Je suis Canadien.',
+        notes: ['« -jin » ajouté à un pays forme la nationalité (Kanada-jin = Canadien).']
       }
     ],
     exercises: {
       version: [
         { jp: '私はカナダ人です。', fr: 'Je suis Canadien.' },
-        { jp: '由美さんもカナダ人ですか。', fr: 'Yumi aussi est Canadienne ?' }
+        { jp: 'リュックさんもエンジニアですか。', fr: 'Luc aussi est ingénieur ?' }
       ],
       theme: [
         { prompt: 'Enchanté.', answer: 'はじめまして', hint: 'Hajimemashite' },
@@ -219,7 +236,8 @@ export const LESSONS = [
     guide: {
       goal: 'Demander et indiquer un chemin en combinant « wa », « no », « o » et « kudasai ».',
       formula: '[Lieu] + wa + doko desu ka / [Lieu] + o + [Verbe -te] + kudasai',
-      breakdown: 'On retrouve « sumimasen » (Leçon 1), « o + kudasai » (Leçon 2) et « wa » (Leçon 3). « No » relie deux noms (« coin DE la supérette »).'
+      breakdown: 'On retrouve « sumimasen » (Leçon 1), « o + kudasai » (Leçon 2) et « wa » (Leçon 3). « No » relie deux noms (« coin DE la supérette »).',
+      recap: 'Reprises Leçons 1-3 : sumimasen, o ... kudasai, wa, desu ne'
     },
     culture: {
       title: 'Les konbini, piliers des quartiers japonais',
@@ -227,6 +245,7 @@ export const LESSONS = [
     },
     lines: [
       {
+        speaker: 'B',
         jp: 'すみません、駅はどこですか。',
         kana: 'すみません、えきはどこですか。',
         romaji: 'Sumimasen, eki wa doko desu ka.',
@@ -235,6 +254,7 @@ export const LESSONS = [
         notes: ['« Doko » = où. On reprend « sumimasen » (Leçon 1) et « wa ... desu ka » (Leçon 3).']
       },
       {
+        speaker: 'A',
         jp: '駅ですか。あそこですよ。',
         kana: 'えきですか。あそこですよ。',
         romaji: 'Eki desu ka. Asoko desu yo.',
@@ -243,22 +263,25 @@ export const LESSONS = [
         notes: ['« Asoko » = là-bas. La particule « yo » rassure ou précise l’information.']
       },
       {
-        jp: 'ああ、あそこですね。まずまっすぐ行ってください。',
-        kana: 'ああ、あそこですね。まずまっすぐいってください。',
-        romaji: 'Ā, asoko desu ne. Mazu massugu itte kudasai.',
-        literal: 'Ah, là-bas est n’est-ce-pas. D’abord tout-droit allez s’il-vous-plaît.',
-        fr: 'Ah, c’est là-bas, n’est-ce pas ? D’abord, allez tout droit, s’il vous plaît.',
-        notes: ['« Verbe en -te + kudasai » demande poliment une action (« veuillez aller... »).']
+        speaker: 'B',
+        jp: 'ああ、あそこですね。どう行きますか。',
+        kana: 'ああ、あそこですね。どういきますか。',
+        romaji: 'Ā, asoko desu ne. Dō ikimasu ka.',
+        literal: 'Ah, là-bas est n’est-ce-pas. Comment allez-vous [?] ?',
+        fr: 'Ah, c’est là-bas, n’est-ce pas ? Comment y va-t-on ?',
+        notes: ['Reprise de « desu ne » (Leçon 2) et « ikimasu » (Leçon 1).']
       },
       {
-        jp: 'そして、コンビニの角を左に曲がってください。',
-        kana: 'そして、コンビニのかどをひだりにまがってください。',
-        romaji: 'Soshite, konbini no kado o hidari ni magatte kudasai.',
-        literal: 'Ensuite, supérette de coin [COD] gauche vers tournez s’il-vous-plaît.',
-        fr: 'Ensuite, tournez à gauche au coin de la supérette.',
-        notes: ['« No » relie « konbini » et « kado » (« le coin de la supérette ») ; « o » précède le verbe « magatte ».']
+        speaker: 'A',
+        jp: 'まずまっすぐ行って、コンビニの角を左に曲がってください。',
+        kana: 'まずまっすぐいって、コンビニのかどをひだりにまがってください。',
+        romaji: 'Mazu massugu itte, konbini no kado o hidari ni magatte kudasai.',
+        literal: 'D’abord tout-droit en-allant, supérette de coin [COD] gauche vers tournez s’il-vous-plaît.',
+        fr: 'D’abord allez tout droit, puis tournez à gauche au coin de la supérette.',
+        notes: ['« No » relie « konbini » et « kado » (« le coin de la supérette ») ; « o ... kudasai » (Leçon 2) demande l’action.']
       },
       {
+        speaker: 'B',
         jp: '分かりました。どうもありがとうございます。',
         kana: 'わかりました。どうもありがとうございます。',
         romaji: 'Wakarimashita. Dōmo arigatō gozaimasu.',
@@ -291,10 +314,12 @@ export const LESSONS = [
     guide: {
       goal: 'Acheter des billets en précisant la destination et la quantité, avec calme.',
       formula: '[Lieu] + made + [Objet] + o + [Chiffre + Compteur] + kudasai',
-      breakdown: 'On réutilise « o ... kudasai » (Leçon 2) et « wa ... desu ne » (Leçons 1-2). « Made » indique « jusqu’à ».'
+      breakdown: 'On réutilise « o ... kudasai » (Leçon 2) et « wa ... desu ne » (Leçons 1-2). « Made » indique « jusqu’à ».',
+      recap: 'Reprises Leçons 1-4 : sumimasen, o ... kudasai, desu ne, wa'
     },
     lines: [
       {
+        speaker: 'B',
         jp: 'すみません、東京まで切符を二枚ください。',
         kana: 'すみません、とうきょうまできっぷをにまいください。',
         romaji: 'Sumimasen, Tōkyō made kippu o ni-mai kudasai.',
@@ -303,6 +328,7 @@ export const LESSONS = [
         notes: ['« Made » = jusqu’à. « -mai » compte les objets plats (billets, feuilles).']
       },
       {
+        speaker: 'A',
         jp: '東京ですね。はい、二枚ですね。',
         kana: 'とうきょうですね。はい、にまいですね。',
         romaji: 'Tōkyō desu ne. Hai, ni-mai desu ne.',
@@ -311,6 +337,7 @@ export const LESSONS = [
         notes: ['L’employé confirme avec « desu ne » (Leçon 2).']
       },
       {
+        speaker: 'B',
         jp: 'はい、そうです。全部でいくらですか。',
         kana: 'はい、そうです。ぜんぶでいくらですか。',
         romaji: 'Hai, sō desu. Zenbu de ikura desu ka.',
@@ -319,6 +346,7 @@ export const LESSONS = [
         notes: ['« Sō desu » = c’est cela / oui. « Ikura » = combien (prix).']
       },
       {
+        speaker: 'A',
         jp: '全部で四百円です。',
         kana: 'ぜんぶでよんひゃくえんです。',
         romaji: 'Zenbu de yon-hyaku-en desu.',
@@ -327,6 +355,7 @@ export const LESSONS = [
         notes: ['Yon-hyaku-en = 400 yens.']
       },
       {
+        speaker: 'B',
         jp: 'はい、千円です。お釣りは六百円ですね。',
         kana: 'はい、せんえんです。おつりはろっぴゃくえんですね。',
         romaji: 'Hai, sen-en desu. O-tsuri wa roppyaku-en desu ne.',
@@ -359,7 +388,8 @@ export const LESSONS = [
     guide: {
       goal: 'Comparer des articles selon leur distance et commenter leur prix.',
       formula: '[Kore / Sore / Are] + wa + [Prix / Adjectif] + desu',
-      breakdown: '« Kore » (près de moi), « sore » (près de toi), « are » (loin des deux). On réemploie « ikura », « ne » et « yo ».'
+      breakdown: '« Kore » (près de moi), « sore » (près de toi), « are » (loin des deux). On réemploie « ikura », « ne » et « yo ».',
+      recap: 'Reprises Leçons 1-5 : ikura desu ka, desu ne, desu yo'
     },
     culture: {
       title: 'Le yen (円) et l’absence de pourboire',
@@ -367,6 +397,7 @@ export const LESSONS = [
     },
     lines: [
       {
+        speaker: 'B',
         jp: 'すみません、これはいくらですか。',
         kana: 'すみません、これはいくらですか。',
         romaji: 'Sumimasen, kore wa ikura desu ka.',
@@ -375,6 +406,7 @@ export const LESSONS = [
         notes: ['« Kore » désigne l’objet proche de celui qui parle ; « ikura » a été vu en Leçon 5.']
       },
       {
+        speaker: 'A',
         jp: 'それは三千円です。',
         kana: 'それはさんぜんえんです。',
         romaji: 'Sore wa san-zen-en desu.',
@@ -383,6 +415,7 @@ export const LESSONS = [
         notes: ['« Sore » désigne ce qui est proche de l’interlocuteur.']
       },
       {
+        speaker: 'B',
         jp: 'ああ、三千円ですか。ちょっと高いですね。',
         kana: 'ああ、さんぜんえんですか。ちょっとたかいですね。',
         romaji: 'Ā, san-zen-en desu ka. Chotto takai desu ne.',
@@ -391,6 +424,7 @@ export const LESSONS = [
         notes: ['Reprise en écho du prix avant de donner son avis avec « ne » (Leçon 2).']
       },
       {
+        speaker: 'A',
         jp: 'では、あれはどうですか。',
         kana: 'では、あれはどうですか。',
         romaji: 'De wa, are wa dō desu ka.',
@@ -399,6 +433,7 @@ export const LESSONS = [
         notes: ['« Are » désigne ce qui est éloigné des deux personnes ; « dō desu ka » demande un avis (« comment est... ? »).']
       },
       {
+        speaker: 'A',
         jp: 'あれは千五百円です。とても安いですよ！',
         kana: 'あれはせんごひゃくえんです。とてもやすいですよ！',
         romaji: 'Are wa sen-go-hyaku-en desu. Totemo yasui desu yo!',
@@ -477,10 +512,12 @@ export const LESSONS = [
     guide: {
       goal: 'Demander l’heure et décrire sa routine quotidienne avec des verbes polis en « -masu ».',
       formula: '[Heure] + ni + [Objet] + o + [Verbe -masu]',
-      breakdown: '« Ni » fixe le moment précis (« à 7h ») ; le verbe en « -masu » vient en fin de phrase. On retrouve « sumimasen », « o » et « mo ».'
+      breakdown: '« Ni » fixe le moment précis (« à 7h ») ; le verbe en « -masu » vient en fin de phrase. On retrouve « sumimasen », « o » et « mo ».',
+      recap: 'Reprises Leçons 1-3 : sumimasen, o (COD), watashi mo, kōhī'
     },
     lines: [
       {
+        speaker: 'B',
         jp: 'すみません、今何時ですか。',
         kana: 'すみません、いまなんじですか。',
         romaji: 'Sumimasen, ima nan-ji desu ka.',
@@ -489,6 +526,7 @@ export const LESSONS = [
         notes: ['« Ima » = maintenant ; « nan-ji » = quelle heure.']
       },
       {
+        speaker: 'A',
         jp: '今ですか。午前八時半です。',
         kana: 'いまですか。ごぜんはちじはんです。',
         romaji: 'Ima desu ka. Gozen hachi-ji han desu.',
@@ -497,6 +535,7 @@ export const LESSONS = [
         notes: ['« Han » = et demie. Gozen = matin, Gogo = après-midi.']
       },
       {
+        speaker: 'B',
         jp: '早いですね。毎日何時に起きますか。',
         kana: 'はやいですね。まいにちなんじにおきますか。',
         romaji: 'Hayai desu ne. Mainichi nan-ji ni okimasu ka.',
@@ -505,6 +544,7 @@ export const LESSONS = [
         notes: ['« Ni » marque l’heure à laquelle se produit l’action (« à... »).']
       },
       {
+        speaker: 'A',
         jp: '七時に起きます。それから朝ご飯を食べます。',
         kana: 'しちじにおきます。それからあさごはんをたべます。',
         romaji: 'Shichi-ji ni okimasu. Sorekara asa-gohan o tabemasu.',
@@ -513,6 +553,7 @@ export const LESSONS = [
         notes: ['On retrouve la particule « o » (Leçon 2) devant le verbe « tabemasu » (manger).']
       },
       {
+        speaker: 'B',
         jp: '私も七時に起きます。コーヒーも飲みます。',
         kana: 'わたしもななじにおきます。コーヒーものみます。',
         romaji: 'Watashi mo shichi-ji ni okimasu. Kōhī mo nomimasu.',
@@ -545,7 +586,8 @@ export const LESSONS = [
     guide: {
       goal: 'Dire ce qu’on a envie de manger et choisir sa boisson, en réutilisant « to » et « wa ».',
       formula: '[Chose désirée] + ga + [Radical verbe]-tai desu',
-      breakdown: 'Remplacez « -masu » par « -tai desu » (tabemasu → tabetai desu = vouloir manger). Pour choisir : « [Option] ni shimasu ».'
+      breakdown: 'Remplacez « -masu » par « -tai desu » (tabemasu → tabetai desu = vouloir manger). Pour choisir : « [Option] ni shimasu ».',
+      recap: 'Reprises Leçons 1-3 : to (et), wa, sochira wa ?, watashi mo'
     },
     culture: {
       title: 'L’izakaya et le rituel du Kanpai',
@@ -553,6 +595,7 @@ export const LESSONS = [
     },
     lines: [
       {
+        speaker: 'A',
         jp: 'お疲れさまです。今日、何を食べたいですか。',
         kana: 'おつかれさまです。きょう、なにをたべたいですか。',
         romaji: 'Otsukaresama desu. Kyō, nani o tabetai desu ka.',
@@ -561,6 +604,7 @@ export const LESSONS = [
         notes: ['« Otsukaresama desu » salue naturellement la fin d’une journée ou d’un effort.']
       },
       {
+        speaker: 'B',
         jp: 'そうですね。焼き鳥と枝豆が食べたいです。',
         kana: 'そうですね。やきとりとえだまめがたべたいです。',
         romaji: 'Sō desu ne. Yakitori to edamame ga tabetai desu.',
@@ -569,6 +613,7 @@ export const LESSONS = [
         notes: ['« To » relie les deux plats (Leçon 2) ; avec « -tai », l’objet prend souvent « ga » ou « o ».']
       },
       {
+        speaker: 'A',
         jp: 'いいですね。飲み物はどうしますか。',
         kana: 'いいですね。のみものはどうしますか。',
         romaji: 'Ii desu ne. Nomimono wa dō shimasu ka.',
@@ -577,6 +622,7 @@ export const LESSONS = [
         notes: ['« Nomimono wa » reprend le thème avec « wa » (Leçon 3).']
       },
       {
+        speaker: 'B',
         jp: '私は生ビールにします。そちらは？',
         kana: 'わたしはなまビールにします。そちらは？',
         romaji: 'Watashi wa nama-bīru ni shimasu. Sochira wa?',
@@ -585,6 +631,7 @@ export const LESSONS = [
         notes: ['« X ni shimasu » exprime un choix (« je prends X ») ; « sochira wa ? » relance la conversation (Leçon 1).']
       },
       {
+        speaker: 'A',
         jp: '私もビールにします。では、乾杯！',
         kana: 'わたしもビールにします。では、かんぱい！',
         romaji: 'Watashi mo bīru ni shimasu. De wa, kanpai!',
@@ -617,10 +664,12 @@ export const LESSONS = [
     guide: {
       goal: 'Parler de la météo et d’un week-end au passé en réutilisant « desu », « ne » et « mo ».',
       formula: 'Nom/Adj-na + deshita  |  Adj-i (-i → -katta) + desu',
-      breakdown: 'Les noms et adjectifs en -na font leur passé avec « deshita » ; les adjectifs en -i remplacent -i par « -katta desu ».'
+      breakdown: 'Les noms et adjectifs en -na font leur passé avec « deshita » ; les adjectifs en -i remplacent -i par « -katta desu ».',
+      recap: 'Reprises Leçons 3, 4, 9 : no, watashi mo, forme en -tai'
     },
     lines: [
       {
+        speaker: 'A',
         jp: '昨日はいい天気でしたね。',
         kana: 'きのうはいいてんきでしたね。',
         romaji: 'Kinō wa ii tenki deshita ne.',
@@ -629,6 +678,7 @@ export const LESSONS = [
         notes: ['« Deshita » est le passé poli de « desu » (« était »).']
       },
       {
+        speaker: 'B',
         jp: '本当ですね。でも今日はちょっと寒いです。',
         kana: 'ほんとうですね。でもきょうはちょっとさむいです。',
         romaji: 'Hontō desu ne. Demo kyō wa chotto samui desu.',
@@ -637,6 +687,7 @@ export const LESSONS = [
         notes: ['« Samui » est un adjectif en -i au présent (« samui desu »).']
       },
       {
+        speaker: 'A',
         jp: 'ところで、週末の旅行はどうでしたか。',
         kana: 'ところで、しゅうまつのりょこうはどうでしたか。',
         romaji: 'Tokoro de, shūmatsu no ryokō wa dō deshita ka.',
@@ -645,6 +696,7 @@ export const LESSONS = [
         notes: ['« Tokoro de » amène un nouveau sujet en douceur (« au fait... ») ; « no » relie « week-end » et « voyage » (Leçon 4).']
       },
       {
+        speaker: 'B',
         jp: 'とても楽しかったですよ！京都は綺麗でした。',
         kana: 'とてもたのしかったですよ！きょうとはきれいでした。',
         romaji: 'Totemo tanoshikatta desu yo! Kyōto wa kirei deshita.',
@@ -653,6 +705,7 @@ export const LESSONS = [
         notes: ['Tanoshii → tanoshikatta desu (adjectif en -i) ; kirei → kirei deshita (adjectif en -na).']
       },
       {
+        speaker: 'A',
         jp: 'いいですね。私も京都に行きたいです。',
         kana: 'いいですね。わたしもきょうとにいきたいです。',
         romaji: 'Ii desu ne. Watashi mo Kyōto ni ikitai desu.',
@@ -685,7 +738,8 @@ export const LESSONS = [
     guide: {
       goal: 'Expliquer un trajet, un moyen de transport et une durée, en retrouvant « made » et « ikimasu ».',
       formula: '[Départ] kara [Arrivée] made + [Moyen] de + ikimasu',
-      breakdown: '« Kara » (depuis) et « made » (jusqu’à, vu en Leçon 5) encadrent le trajet ; « de » marque le moyen utilisé.'
+      breakdown: '« Kara » (depuis) et « made » (jusqu’à, vu en Leçon 5) encadrent le trajet ; « de » marque le moyen utilisé.',
+      recap: 'Reprises Leçons 5, 8, 10 : made, han (et demie), suite du voyage à Kyoto'
     },
     culture: {
       title: 'Le Shinkansen, pionnier de la grande vitesse (1964)',
@@ -693,6 +747,7 @@ export const LESSONS = [
     },
     lines: [
       {
+        speaker: 'A',
         jp: '京都の次は、どうやって大阪まで行きますか。',
         kana: 'きょうとのつぎは、どうやっておおさかまでいきますか。',
         romaji: 'Kyōto no tsugi wa, dō yatte Ōsaka made ikimasu ka.',
@@ -701,6 +756,7 @@ export const LESSONS = [
         notes: ['Relie l’étape de Kyoto (Leçon 10) à la suite du voyage avec « made » (Leçon 5).']
       },
       {
+        speaker: 'B',
         jp: '新幹線で行きます。速くて快適ですよ。',
         kana: 'しんかんせんでいきます。はやくてかいてきですよ。',
         romaji: 'Shinkansen de ikimasu. Hayakute kaiteki desu yo.',
@@ -709,6 +765,7 @@ export const LESSONS = [
         notes: ['« De » indique le moyen de transport ; hayai → hayakute pour relier à un autre adjectif.']
       },
       {
+        speaker: 'A',
         jp: 'なるほど。東京から大阪までどのくらいかかりますか。',
         kana: 'なるほど。とうきょうからおおさかまでどのくらいかかりますか。',
         romaji: 'Naruhodo. Tōkyō kara Ōsaka made dono kurai kakarimasu ka.',
@@ -717,6 +774,7 @@ export const LESSONS = [
         notes: ['« Naruhodo » marque qu’on saisit l’explication ; « kara ... made » = de ... à.']
       },
       {
+        speaker: 'B',
         jp: '約二時間半かかります。',
         kana: 'やくにじかんはんかかります。',
         romaji: 'Yaku ni-jikan han kakarimasu.',
@@ -725,6 +783,7 @@ export const LESSONS = [
         notes: ['« Han » (et demie) a déjà été vu pour l’heure en Leçon 8.']
       },
       {
+        speaker: 'A',
         jp: '早いですね！私も乗ってみたいです。',
         kana: 'はやいですね！わたしもなってみたいです。',
         romaji: 'Hayai desu ne! Watashi mo notte mitai desu.',
@@ -757,7 +816,8 @@ export const LESSONS = [
     guide: {
       goal: 'Proposer une sortie, s’accorder sur un lieu et une heure sans brusquer l’autre.',
       formula: '[Action] + masen ka ?  →  [Action] + mashō !',
-      breakdown: '« -masen ka » invite avec douceur (« ne feriez-vous pas... ? ») ; « -mashō » propose une action commune (« faisons-le ! »).'
+      breakdown: '« -masen ka » invite avec douceur (« ne feriez-vous pas... ? ») ; « -mashō » propose une action commune (« faisons-le ! »).',
+      recap: 'Reprises Leçons 4 & 8 : nan-ji ni (à quelle heure), doko (où), nomimasu'
     },
     culture: {
       title: 'Hachikō, symbole de fidélité à Shibuya',
@@ -765,6 +825,7 @@ export const LESSONS = [
     },
     lines: [
       {
+        speaker: 'B',
         jp: '今度の土曜日、一緒に映画を見ませんか。',
         kana: 'こんどのどようび、いっしょにえいがをみませんか。',
         romaji: 'Kondo no doyōbi, issho ni eiga o mimasen ka.',
@@ -773,6 +834,7 @@ export const LESSONS = [
         notes: ['« -masen ka » est la forme courante et prévenante pour inviter.']
       },
       {
+        speaker: 'A',
         jp: 'いいですね！ぜひ行きましょう。',
         kana: 'いいですね！ぜひいきましょう。',
         romaji: 'Ii desu ne! Zehi ikimashō.',
@@ -781,6 +843,7 @@ export const LESSONS = [
         notes: ['« -mashō » propose d’agir ensemble (« allons-y »).']
       },
       {
+        speaker: 'B',
         jp: '映画のあとで、お茶も飲みませんか。',
         kana: 'えいがのあとで、おちゃものみませんか。',
         romaji: 'Eiga no ato de, o-cha mo nomimasen ka.',
@@ -789,6 +852,7 @@ export const LESSONS = [
         notes: ['« Mo » (aussi) et « nomimasu » (boire, Leçon 8) s’enchaînent naturellement après le cinéma.']
       },
       {
+        speaker: 'A',
         jp: '賛成です。何時にどこで会いましょうか。',
         kana: 'さんせいです。なんじにどこであいましょうか。',
         romaji: 'Sansei desu. Nan-ji ni doko de aimashō ka.',
@@ -797,6 +861,7 @@ export const LESSONS = [
         notes: ['« Nan-ji ni » (Leçon 8) + « doko de » (Leçon 4) : repère horaire et lieu de rencontre.']
       },
       {
+        speaker: 'B',
         jp: '三時に渋谷駅のハチ公前で会いましょう。',
         kana: 'さんじにしぶやえきのハチこうまえであいましょう。',
         romaji: 'San-ji ni Shibuya-eki no Hachikō-mae de aimashō.',
@@ -829,10 +894,12 @@ export const LESSONS = [
     guide: {
       goal: 'Échanger sur ses goûts et ses points forts avec nuance, en réemployant « demo » et « mo ».',
       formula: '[Passion / Talent] + ga + [suki / tokui / jōzu] + desu',
-      breakdown: '« Suki » (aimé) et « tokui » (point fort) s’emploient comme des adjectifs : l’élément aimé est suivi de « ga ».'
+      breakdown: '« Suki » (aimé) et « tokui » (point fort) s’emploient comme des adjectifs : l’élément aimé est suivi de « ga ».',
+      recap: 'Reprises Leçons 10 & 12 : deshita, demo, issho ni, -mashō'
     },
     lines: [
       {
+        speaker: 'A',
         jp: '映画の音楽も素敵でしたね。どんな音楽が好きですか。',
         kana: 'えいがのおんがくもすてきでしたね。どんなおんがくがすきですか。',
         romaji: 'Eiga no ongaku mo suteki deshita ne. Donna ongaku ga suki desu ka.',
@@ -841,6 +908,7 @@ export const LESSONS = [
         notes: ['Fait le lien avec le film de la Leçon 12 et le passé en « deshita » de la Leçon 10.']
       },
       {
+        speaker: 'B',
         jp: 'ジャズと日本のロックが大好きです。',
         kana: 'ジャズとにほんのロックがだいすきです。',
         romaji: 'Jazu to Nihon no rokku ga daisuki desu.',
@@ -849,6 +917,7 @@ export const LESSONS = [
         notes: ['« Daisuki » = adorer ; « Nihon no » (Leçon 4) qualifie le rock.']
       },
       {
+        speaker: 'A',
         jp: 'いいですね。スポーツもしますか。',
         kana: 'いいですね。スポーツもしますか。',
         romaji: 'Ii desu ne. Supōtsu mo shimasu ka.',
@@ -857,6 +926,7 @@ export const LESSONS = [
         notes: ['« Mo » = aussi (Leçon 1 / Leçon 8).']
       },
       {
+        speaker: 'B',
         jp: 'はい、テニスが得意です。でも水泳はあまり上手じゃありません。',
         kana: 'はい、テニスがとくいです。でもすいえいはあまりじょうずじゃありません。',
         romaji: 'Hai, tenisu ga tokui desu. Demo suiei wa amari jōzu ja arimasen.',
@@ -865,6 +935,7 @@ export const LESSONS = [
         notes: ['« Demo » (mais) a été vu en Leçon 10 ; « amari + négation » nuance (« pas très »).']
       },
       {
+        speaker: 'A',
         jp: 'テニスいいですね！今度一緒にしましょう。',
         kana: 'テニスいいですね！こんどいっしょにしましょう。',
         romaji: 'Tenisu ii desu ne! Kondo issho ni shimashō.',
