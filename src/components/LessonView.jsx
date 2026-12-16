@@ -12,7 +12,8 @@ import {
   Repeat,
   List,
   Compass,
-  Landmark
+  Landmark,
+  History
 } from 'lucide-react';
 import Exercises from './Exercises';
 import ActiveWave from './ActiveWave';
@@ -143,7 +144,6 @@ export default function LessonView({
 
       {subTab === 'dialogue' && (
         <div className="space-y-4">
-          {/* Encart pédagogique : Objectif & Structure de phrase */}
           {lesson.guide && (
             <div className="p-4 rounded-2xl bg-sky-50/80 dark:bg-sky-950/30 border border-sky-200/80 dark:border-sky-900/50 space-y-2.5">
               <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-sky-800 dark:text-sky-300">
@@ -159,6 +159,12 @@ export default function LessonView({
               <p className="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
                 {lesson.guide.breakdown}
               </p>
+              {lesson.guide.recap && (
+                <div className="flex items-center gap-1.5 pt-1 text-[11px] font-medium text-sky-700 dark:text-sky-400">
+                  <History className="w-3.5 h-3.5 shrink-0" />
+                  <span>{lesson.guide.recap}</span>
+                </div>
+              )}
             </div>
           )}
 
@@ -311,7 +317,6 @@ export default function LessonView({
             </>
           )}
 
-          {/* Bulle historico-culturelle */}
           {lesson.culture && (
             <div className="p-4 rounded-2xl bg-indigo-50/75 dark:bg-indigo-950/30 border border-indigo-200/80 dark:border-indigo-900/50 space-y-1.5">
               <div className="flex items-center gap-1.5 text-xs font-bold text-indigo-800 dark:text-indigo-300">
