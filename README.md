@@ -1,7 +1,15 @@
-# Kōyō 紅葉メソッド — Japonais intuitif (v1.3)
+# Kōyō Japonais (v2 — Micro-leçons)
 
-Application web progressive d'apprentissage du japonais inspirée d'Assimil :
-- Alternance de voix distinctes (locuteurs A & B) lors de la lecture des dialogues
-- Dialogues fluides avec transitions naturelles et reprise spiralaire des notions antérieures
-- Fiches **« Ce qu'on apprend & Structure »** concises et bulles **historico-culturelles**
-- Deuxième Vague automatique dès la Leçon 8, audio natif et syllabaire Kana
+Version simplifiée orientée rétention :
+- Dialogues courts (2 répliques en général)
+- Nouveautés limitées (`newTokens`) et recyclage explicite (`recycledFrom`)
+- Leçons de révision intégrées (`type: "review"`)
+- Bloc de répétition à voix haute (`drillLine`) + synthèse vocale système (`useSpeech`)
+- Détails grammaticaux/culturels masqués par défaut
+
+## Démarrage
+```bash
+npm install
+npm run validate:lessons
+npm run dev
+```

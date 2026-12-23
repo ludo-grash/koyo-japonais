@@ -1,0 +1,310 @@
+[
+  {
+    "id": "L01",
+    "unit": 1,
+    "type": "dialogue",
+    "title": "Bonjour le matin",
+    "targetPattern": "おはよう (salutation matinale)",
+    "newTokens": [
+      "おはよう"
+    ],
+    "recycledFrom": [],
+    "drillLine": {
+      "speaker": "A",
+      "jp": "おはよう。",
+      "romaji": "Ohayō.",
+      "fr": "Bonjour (matin)."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "jp": "おはよう。",
+        "romaji": "Ohayō.",
+        "fr": "Bonjour."
+      },
+      {
+        "speaker": "B",
+        "jp": "おはよう。",
+        "romaji": "Ohayō.",
+        "fr": "Bonjour."
+      }
+    ],
+    "details": {
+      "grammar": "おはよう est la forme familière et courante du matin. En contexte formel, on ajoute ございます.",
+      "culture": "Au Japon, on salue souvent ses voisins ou collègues dès le matin avec un hochement de tête."
+    }
+  },
+  {
+    "id": "L02",
+    "unit": 1,
+    "type": "dialogue",
+    "title": "Appeler quelqu'un",
+    "targetPattern": "Prénom + おはよう",
+    "newTokens": [
+      "ケンジ"
+    ],
+    "recycledFrom": [
+      "L01"
+    ],
+    "drillLine": {
+      "speaker": "A",
+      "jp": "おはよう、ケンジ。",
+      "romaji": "Ohayō, Kenji.",
+      "fr": "Bonjour, Kenji."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "jp": "おはよう、ケンジ。",
+        "romaji": "Ohayō, Kenji.",
+        "fr": "Bonjour, Kenji."
+      },
+      {
+        "speaker": "B",
+        "jp": "おはよう。",
+        "romaji": "Ohayō.",
+        "fr": "Bonjour."
+      }
+    ],
+    "details": {
+      "grammar": "On place le prénom directement avant ou après la salutation à l'oral.",
+      "culture": "Les prénoms en katakana sont fréquents dans les exercices pour distinguer les noms étrangers ou neutres."
+    }
+  },
+  {
+    "id": "L03",
+    "unit": 1,
+    "type": "dialogue",
+    "title": "Ça va ?",
+    "targetPattern": "元気？ (question simple)",
+    "newTokens": [
+      "元気？"
+    ],
+    "recycledFrom": [
+      "L01",
+      "L02"
+    ],
+    "drillLine": {
+      "speaker": "B",
+      "jp": "元気？",
+      "romaji": "Genki?",
+      "fr": "Ça va ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "jp": "おはよう、ケンジ。",
+        "romaji": "Ohayō, Kenji.",
+        "fr": "Bonjour, Kenji."
+      },
+      {
+        "speaker": "B",
+        "jp": "おはよう。元気？",
+        "romaji": "Ohayō. Genki?",
+        "fr": "Bonjour. Ça va ?"
+      }
+    ],
+    "details": {
+      "grammar": "L'intonation montante suffit à transformer 元気 en question familière.",
+      "culture": "En japonais courant, on omet souvent le pronom « tu »."
+    }
+  },
+  {
+    "id": "L04",
+    "unit": 1,
+    "type": "dialogue",
+    "title": "Oui, ça va",
+    "targetPattern": "うん、元気",
+    "newTokens": [
+      "うん",
+      "よかった"
+    ],
+    "recycledFrom": [
+      "L01",
+      "L03"
+    ],
+    "drillLine": {
+      "speaker": "A",
+      "jp": "うん、元気。",
+      "romaji": "Un, genki.",
+      "fr": "Ouais, ça va."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "jp": "うん、元気。",
+        "romaji": "Un, genki.",
+        "fr": "Ouais, ça va."
+      },
+      {
+        "speaker": "B",
+        "jp": "よかった。おはよう！",
+        "romaji": "Yokatta. Ohayō!",
+        "fr": "Tant mieux. Bonjour !"
+      }
+    ],
+    "details": {
+      "grammar": "うん signifie « ouais / oui » entre proches ; よかった exprime le soulagement (« tant mieux »).",
+      "culture": "Évite うん avec des inconnus ou au travail."
+    }
+  },
+  {
+    "id": "L05",
+    "unit": 1,
+    "type": "review",
+    "title": "Révision éclair — Matin",
+    "targetPattern": "Recyclage L01–L04",
+    "newTokens": [],
+    "recycledFrom": [
+      "L01",
+      "L02",
+      "L03",
+      "L04"
+    ],
+    "drillLine": {
+      "speaker": "B",
+      "jp": "元気？",
+      "romaji": "Genki?",
+      "fr": "Ça va ?"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "jp": "おはよう。",
+        "romaji": "Ohayō.",
+        "fr": "Bonjour."
+      },
+      {
+        "speaker": "B",
+        "jp": "おはよう、ケンジ。元気？",
+        "romaji": "Ohayō, Kenji. Genki?",
+        "fr": "Bonjour, Kenji. Ça va ?"
+      },
+      {
+        "speaker": "A",
+        "jp": "うん、元気。よかった！",
+        "romaji": "Un, genki. Yokatta!",
+        "fr": "Ouais, ça va. Tant mieux !"
+      }
+    ],
+    "details": {
+      "grammar": "Aucune nouveauté : concentre-toi sur le rythme et l'écoute.",
+      "culture": "Répète chaque réplique à voix haute après la voix féminine ou masculine."
+    }
+  },
+  {
+    "id": "L06",
+    "unit": 2,
+    "type": "dialogue",
+    "title": "C'est moi",
+    "targetPattern": "〜だよ / 私 (douceur)",
+    "newTokens": [
+      "私",
+      "だよ"
+    ],
+    "recycledFrom": [
+      "L01",
+      "L03"
+    ],
+    "drillLine": {
+      "speaker": "A",
+      "jp": "私だよ。",
+      "romaji": "Watashi da yo.",
+      "fr": "C'est moi."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "jp": "おはよう。私だよ。",
+        "romaji": "Ohayō. Watashi da yo.",
+        "fr": "Bonjour. C'est moi."
+      },
+      {
+        "speaker": "B",
+        "jp": "あ、元気？",
+        "romaji": "A, genki?",
+        "fr": "Ah, ça va ?"
+      }
+    ],
+    "details": {
+      "grammar": "よ ajoute une nuance d'affirmation chaleureuse ou d'information.",
+      "culture": "私 est neutre et utilisable par tous."
+    }
+  },
+  {
+    "id": "L07",
+    "unit": 2,
+    "type": "dialogue",
+    "title": "Merci",
+    "targetPattern": "ありがとう",
+    "newTokens": [
+      "ありがとう"
+    ],
+    "recycledFrom": [
+      "L04",
+      "L06"
+    ],
+    "drillLine": {
+      "speaker": "A",
+      "jp": "ありがとう。",
+      "romaji": "Arigatō.",
+      "fr": "Merci."
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "jp": "よかったね。",
+        "romaji": "Yokatta ne.",
+        "fr": "Tant mieux, hein."
+      },
+      {
+        "speaker": "A",
+        "jp": "うん、ありがとう。",
+        "romaji": "Un, arigatō.",
+        "fr": "Ouais, merci."
+      }
+    ],
+    "details": {
+      "grammar": "ね cherche l'accord de l'autre personne.",
+      "culture": "ありがとう suffit entre amis ; ありがとうございます est plus poli."
+    }
+  },
+  {
+    "id": "L08",
+    "unit": 2,
+    "type": "dialogue",
+    "title": "À plus tard",
+    "targetPattern": "またね",
+    "newTokens": [
+      "またね"
+    ],
+    "recycledFrom": [
+      "L02",
+      "L07"
+    ],
+    "drillLine": {
+      "speaker": "B",
+      "jp": "またね、ケンジ。",
+      "romaji": "Mata ne, Kenji.",
+      "fr": "À plus, Kenji."
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "jp": "ありがとう。",
+        "romaji": "Arigatō.",
+        "fr": "Merci."
+      },
+      {
+        "speaker": "B",
+        "jp": "またね、ケンジ。",
+        "romaji": "Mata ne, Kenji.",
+        "fr": "À plus, Kenji."
+      }
+    ],
+    "details": {
+      "grammar": "また signifie « encore / de nouveau ».",
+      "culture": "Très courant en fin de discussion informelle."
+    }
+  }
+]
