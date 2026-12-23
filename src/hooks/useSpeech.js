@@ -48,11 +48,22 @@ export function useSpeech() {
 
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'ja-JP';
-    utterance.rate = rate;
 
     const chosenURI = speaker === 'A' ? femaleVoiceURI : maleVoiceURI;
     const voice = voiceMap.get(chosenURI);
     if (voice) utterance.voice = voice;
+
+    const hasDistinctVoices =
+      voices.length >= 2 && femaleVoiceURI && maleVoiceURI && femaleVoiceURI !== maleVoiceURI;
+
+    if (hasDistinctVoices) {
+      utterance.rate = rate;
+      utterance.pitch = 1.0;
+    } else {
+      // Secours quand le pack japonais n'expose qu'une voix sur Android
+      utterance.rate = speaker === 'A' ? rate : Math.min(1.15, rate + 0.05);
+      utterance.pitch = speaker === 'A' ? 1.12 : 0.82;
+    }
 
     window.speechSynthesis.speak(utterance);
   };
